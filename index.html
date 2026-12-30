@@ -2,103 +2,46 @@
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Daisy Report 2026</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#f3f6fa;--card:#fff;--ink:#112a4a;--mute:#546881;--line:#d8e0ea;--blue:#1557c8;--orange:#e4621b;--green:#13813f}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0d1929;--card:#14243a;--ink:#e8eff8;--mute:#9db0c8;--line:#294062;--blue:#5b97f5;--orange:#ff8c4d;--green:#43c478}}
+:root{--bg:#d9d3c7;--card:#f8f3e6;--ink:#1f1b17;--mute:#5c544a;--line:#b8ad99;--blue:#b3151d;--orange:#c46a12;--green:#1d6b3c}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",Roboto,Arial,sans-serif;font-variant-numeric:tabular-nums}
-main{max-width:1180px;margin:auto;padding:24px 16px}
-header{border-bottom:4px solid var(--orange);padding-bottom:12px;margin-bottom:20px}
-h1{font-size:28px}h2{font-size:17px;margin-bottom:10px}
-small,.m{color:var(--mute);font-size:13px}
-.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));margin-bottom:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:0}
-.kpi b{display:block;font-size:34px;line-height:1.2;color:var(--blue)}
-.up{color:var(--green);font-weight:600}
+body{background:var(--bg);color:var(--ink);font:14px/1.55 "Noto Serif",Georgia,serif;overflow-x:hidden}
+main{max-width:1160px;margin:16px auto;background:var(--card);padding:clamp(12px,3vw,32px)}
+header{text-align:center;border-bottom:4px double var(--ink)}
+.mast{background:var(--blue);color:#fff3d0;padding:10px;font:900 clamp(36px,8vw,88px)/1.2 "Playfair Display",Georgia,serif}
+.issue{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-block:1px solid var(--ink);padding:4px 0;margin:8px 0}
+h1{font:900 clamp(28px,5vw,52px)/1.2 "Playfair Display",Georgia,serif;margin:14px 0 6px}
+.wish{font:700 20px "Playfair Display",Georgia,serif;color:var(--blue)}
+.m,small{color:var(--mute);font-size:13px}
+h2{font:700 22px/1.3 "Playfair Display",Georgia,serif;border-top:3px solid var(--ink);padding-top:6px;margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:0 28px;margin-top:18px}
+.card{min-width:0;padding:8px 0 14px}
+.kpi{border-bottom:1px solid var(--line)}
+.kpi b{display:block;font:900 46px/1.2 "Playfair Display",Georgia,serif;color:var(--blue)}
+.up{color:var(--green);font-weight:700}
 svg{width:100%;height:auto}svg text{fill:var(--ink);font-size:13px;text-anchor:middle}
-.scroll{overflow-x:auto}.scroll svg{min-width:520px}
-.row{display:grid;grid-template-columns:190px 1fr 190px;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
-.bar{height:16px;background:var(--line);border-radius:3px}
-.bar i{display:block;height:100%;background:color-mix(in srgb,var(--blue) 35%,transparent);border-radius:3px}
-.bar i i{background:var(--blue)}
-.row span:last-child{text-align:right}
-@media(max-width:700px){.row{grid-template-columns:1fr}.row span:last-child{text-align:left}}
+.scroll{overflow-x:auto}.scroll svg{min-width:500px}
+.row{display:grid;grid-template-columns:200px 1fr 180px;gap:10px;align-items:center;padding:6px 0;border-bottom:1px dotted var(--line)}
+.bar{height:14px}.bar i{display:block;height:100%;background:#e3b7ab}.bar i i{background:var(--blue)}
+@media(max-width:700px){.row{grid-template-columns:1fr}}
 ul{padding-left:18px}li{margin-bottom:8px}
+footer{text-align:center;border-top:4px double var(--ink);padding-top:10px;color:var(--blue);font:700 20px "Playfair Display",Georgia,serif}
+/* báo hơn */
+.ear{display:flex;justify-content:space-between;font-size:12px;padding-bottom:4px}
+.lead{columns:3 250px;column-gap:28px;column-rule:1px solid var(--line);text-align:justify;hyphens:auto;margin-top:16px;border-bottom:4px double var(--ink);padding-bottom:14px}
+.lead p{margin-bottom:8px}
 
-/* cut + glitch */
-:root{color-scheme:dark;--bg:#050b18;--card:#0c1730;--ink:#f2f7ff;--mute:#93a8c9;--line:#1e3157;--blue:#2e7bff;--orange:#ff6a13;--green:#22e07a}
-body{font-family:"Be Vietnam Pro","Segoe UI",sans-serif;background:var(--bg) repeating-linear-gradient(115deg,transparent 0 38px,#2e7bff0d 38px 40px)}
-header{border:0;background:var(--orange);color:#050b18;padding:18px 24px 22px;clip-path:polygon(0 0,100% 0,100% 62%,94% 100%,0 100%)}
-header .m{color:#050b18;font-weight:600}
-h1,.kpi b,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-style:italic;font-weight:800}
-h1{font-size:clamp(42px,8vw,84px);line-height:1;position:relative}
-h2{font-size:25px;border-left:8px solid var(--orange);padding-left:10px;transform:skewX(-6deg)}
-.card{border:0;border-radius:0;position:relative;clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px)}
-.card::before{content:"";position:absolute;top:0;right:0;width:45%;height:4px;background:var(--blue)}
-.kpi:nth-child(3n+2)::before{background:var(--orange)}.kpi:nth-child(3n)::before{background:var(--green)}
-.kpi b{font-size:60px;color:var(--ink)}
-.kpi{transition:transform .15s steps(3),background .15s steps(3)}
-.kpi:hover{transform:translate(4px,-4px) skewX(-2deg);background:#14264d}
-.up{display:inline-block;background:var(--green);color:#050b18;padding:0 10px;margin-bottom:6px;transform:skewX(-12deg)}
-.bar,.bar i{border-radius:0}.bar,.bar i{transform-origin:left}
-svg rect{rx:0;transform-box:fill-box;transform-origin:bottom}
-@media(prefers-reduced-motion:no-preference){
-h1{animation:glitch 3s steps(1) infinite}
-.card{opacity:0}
-.card.in{opacity:1;animation:slice .55s steps(6) backwards}
-.in svg rect{animation:grow .7s steps(7) both}
-.in .bar>i{animation:wide .8s steps(9) both}
-}
-@keyframes slice{0%{opacity:1;clip-path:polygon(0 0,0 0,0 100%,0 100%);transform:translateX(-30px)}50%{clip-path:polygon(0 0,70% 0,45% 100%,0 100%);transform:translateX(14px)}100%{opacity:1;clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);transform:none}}
-@keyframes grow{from{transform:scaleY(0)}}
-@keyframes wide{from{transform:scaleX(0)}}
-@keyframes glitch{0%,86%,100%{text-shadow:none;transform:none}88%{text-shadow:-5px 0 #2e7bff,5px 0 #fff;transform:translateX(4px)}91%{text-shadow:5px 0 #2e7bff,-4px 0 #fff;transform:translateX(-5px) skewX(8deg)}94%{text-shadow:-2px 0 #fff;transform:none}}
-
-/* Tết Đinh Mùi 2027 */
-:root{--bg:#4a0710;--card:#6b0d18;--ink:#fff6e0;--mute:#f2c9a0;--line:#9c2a2d;--blue:#ffc93c;--orange:#ff8a3d;--green:#7ee08a}
-body{background:var(--bg) repeating-linear-gradient(115deg,transparent 0 38px,#ffc93c10 38px 40px)}
-header{background:#ffc93c;color:#6b0d18;position:relative}
-header .m{color:#6b0d18}
-header .goat{position:absolute;right:7%;top:8px;font-size:clamp(48px,10vw,100px);line-height:1.2}
-header h1,header p{padding-right:110px}
-.wish{font:italic 800 24px "Barlow Condensed",sans-serif;color:#b3121f}
-.up{background:#ffc93c;color:#6b0d18}
-.petal{position:fixed;top:-30px;z-index:5;pointer-events:none;width:13px;height:13px;border-radius:80% 0 80% 50%;background:#ff9ebb}
-footer{text-align:center;color:#ffc93c;font:italic 800 28px "Barlow Condensed",sans-serif;padding:16px}
-@media(prefers-reduced-motion:no-preference){
-h1{animation-name:glitch-tet}
-.goat{animation:hop 1.6s steps(4) infinite}
-.petal{animation:fall linear infinite}
-}
-@media(prefers-reduced-motion:reduce){.petal{display:none}}
-@keyframes hop{50%{transform:translateY(-12px) rotate(-8deg)}}
-@keyframes fall{to{transform:translate(90px,110vh) rotate(720deg)}}
-@keyframes glitch-tet{0%,86%,100%{text-shadow:none;transform:none}88%{text-shadow:-5px 0 #e0182d,5px 0 #fff;transform:translateX(4px)}92%{text-shadow:5px 0 #e0182d,-4px 0 #fff;transform:translateX(-5px) skewX(8deg)}}
-body{overflow-x:hidden}
-/* dịu màu */
-:root{--bg:#24191b;--card:#322426;--ink:#f1e9dc;--mute:#bcaea0;--line:#4d3a3c;--blue:#cfae70;--orange:#c98d68;--green:#93b99b}
-body{background:var(--bg)}
-header{background:#e6d6b4;color:#4a1f25}
-header .m{color:#4a1f25}.wish{color:#8a3a40}
-.up{background:#4d3a3c;color:var(--green)}
-footer{color:var(--blue)}
-.petal{background:#d9aab2;opacity:.55}
-h1{animation:none!important}
-/* đỏ Tết */
-:root{--bg:#9e1b22;--card:#84141b;--ink:#fff4e2;--mute:#f0cdb4;--line:#b4474b;--blue:#e8c476;--orange:#f0a36b;--green:#a8dfae}
-.up{background:#6a0e14}header{background:#f3dfb2;color:#84141b}header .m,.wish{color:#84141b}
-/* thẻ kem */
-header{background:#e8c476;color:#3a1518}
-footer{color:#e8c476}
-.card{--card:#fff8ea;--ink:#3a1518;--mute:#76574f;--line:#ead9bd;--blue:#b01e28;--orange:#c2641c;--green:#1e7a45;background:#fff8ea;color:#3a1518}
-.card::before,.kpi:nth-child(n)::before{background:#e8c476;width:100%}
-.card h2{color:#8a1820}
-.kpi b{color:#b01e28}
-.kpi:hover{background:#fff1d4}
-.card .up{background:#dcefdc;color:#17663a}
+.lead h3{font:700 17px "Playfair Display",Georgia,serif;margin:6px 0}
+blockquote{break-inside:avoid;border-block:3px solid var(--blue);padding:8px 0;margin:8px 0;text-align:center;font:700 22px/1.35 "Playfair Display",Georgia,serif;color:var(--blue)}
+.grid{gap:0;border-bottom:1px solid var(--ink)}
+.grid>.card{padding:8px 14px 14px;border-right:1px solid var(--line)}
+body{font-size:15px}.lead{text-align:left;hyphens:manual}
+.lead{columns:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:0}
+.lead>div{padding:0 16px;border-left:1px solid var(--line)}.lead>div:first-child{border:0;padding-left:0}
+.lead h3{margin-top:0}
 </style></head><body><main>
-<header><span class="goat" role="img" aria-label="Con dê">🐐</span><h1>Daisy Report 2026</h1><div class="wish">Chúc mừng năm mới 2027<br>Đón Dê Vàng – Tết An Khang!</div><p class="m">Digital Worker. Số liệu H2.2026 so với H1.2026.</p></header>
+<header><div class="ear"><span>Thứ Tư, ngày 30/12/2026</span><span>Ấn phẩm Xuân 2027</span></div><div class="mast">Báo Xuân Daisy</div><div class="issue"><span>Số đặc biệt Tết Đinh Mùi</span><span>Đón Dê Vàng – Tết An Khang!</span><span>Tổng kết 2026</span></div><h1>Daisy xử lý tự phục vụ 76.6% yêu cầu trong nửa cuối năm</h1><div class="wish">Chúc mừng năm mới 2027</div><p class="m">Số liệu H2.2026 so với H1.2026.</p></header><article class="lead"><div><h3>Hơn một triệu lượt</h3><p>Nửa cuối năm 2026, Daisy tiếp nhận 1.06 triệu lượt, tăng 34.5% so với nửa đầu năm. Cứ tám yêu cầu của khách hàng thì có một yêu cầu đi qua trợ lý số này.</p><p>Đáng chú ý, 76.6% số lượt được xử lý theo hình thức tự phục vụ, tương đương khoảng 810 nghìn yêu cầu, tăng 9.9 điểm phần trăm.</p></div><div><h3>Không chỉ trả lời</h3><p>Daisy còn tra cứu dữ liệu, sửa lỗi từ xa, tạo phiếu yêu cầu và cập nhật kết quả trực tiếp trên hệ thống nội bộ.</p></div><div><h3>Khách hàng hài lòng</h3><blockquote>CSAT 4,5 đạt 80.5%, đỉnh tháng 11 là 84.1%</blockquote><p>Lượng token sử dụng đạt 86.11 tỷ, gấp 2.4 lần nửa đầu năm, phản ánh việc mô hình ngôn ngữ lớn tham gia sâu hơn vào nghiệp vụ.</p></div></article>
 
 <section class="grid" id="kpi"></section>
 
@@ -113,23 +56,23 @@ footer{color:#e8c476}
 
 <section class="grid">
 <div class="card"><h2>BP điều phối, LLM thực thi</h2><ul>
-<li>Q4.2025: thoại trả lời và luồng rẽ nhánh cấu hình cứng trong Business Process.</li>
-<li>2026: BP là trung tâm điều phối; các Task kết hợp suy luận của LLM, tri thức chuyên ngành và công cụ nghiệp vụ.</li>
+<li>Q4.2025: câu thoại trả lời và luồng rẽ nhánh cấu hình cứng trong Business Process.</li>
+<li>2026: Business Process (BP) là trung tâm điều phối; các Task kết hợp suy luận của LLM, tri thức chuyên ngành và công cụ nghiệp vụ.</li>
 <li>Token tiêu thụ cả năm 121.56B, riêng H2 86.11B (tăng 142.9% so với H1).</li></ul></div>
 <div class="card"><h2>Mở rộng LLM cho nghiệp vụ lõi</h2><ul>
 <li>Hỗ trợ kỹ thuật: chẩn đoán lỗi, đề xuất AutoFix, hướng dẫn khách hàng hoặc tạo phiếu bảo trì.</li>
-<li>Đăng ký mới: tìm hiểu nhu cầu qua hội thoại, đề xuất gói cước và tạo Lead KHTN.</li>
-<li>Tiếp tục mở rộng cho Thắc mắc cước, Khiếu nại, Thanh lý.</li></ul></div>
+<li>Đăng ký mới: tìm hiểu nhu cầu qua hội thoại, đề xuất gói cước và tạo Lead khách hàng tiềm năng.</li>
+<li>Tiếp tục mở rộng cho thắc mắc cước, khiếu nại, thanh lý.</li></ul></div>
 <div class="card"><h2>Daisy thực thi nghiệp vụ</h2><ul>
 <li>Tra cứu dữ liệu, Auto-fix từ xa, tạo AutoSR, Checklist, Lead và cập nhật trực tiếp trên hệ thống nội bộ.</li>
-<li>Đa kênh: Facebook, Zalo, ứng dụng và website. Cứ 8 yêu cầu của toàn công ty có 1 yêu cầu qua Daisy.</li>
+<li>Đa kênh: Facebook, Zalo, ứng dụng và website. Cứ 8 yêu cầu gửi đến công ty thì có 1 yêu cầu qua Daisy.</li>
 <li>Self-service đạt 76.4% (Q4), CSAT 4,5 đạt đỉnh 84.1%.</li></ul></div>
 </section>
-<footer>🌸 Năm Dê: vạn sự hanh thông, KPI tăng vọt 🐐</footer></main>
+<footer>🌸 Xuân Đinh Mùi: an khang thịnh vượng, vạn sự như ý, thành công nối tiếp thành công 🐐</footer></main>
 <script>
 const $=id=>document.getElementById(id), n=v=>v.toLocaleString('en-US');
 $('kpi').innerHTML=[
-['Traffic H2','1.06M','↑ 34.5%','12.6% tổng toàn công ty. TB 176.2K/tháng, đỉnh T9 14.2%. Cả năm 1.84M.'],
+['Traffic H2','1.06M','↑ 34.5%','Chiếm 12.6% toàn công ty. Trung bình 176.2K/tháng, đỉnh T9 14.2%. Cả năm 1.84M.'],
 ['Token sử dụng','86.11B','↑ 142.9%','Gấp 2.4 lần H1 (35.45B). Cả năm 121.56B.'],
 ['Self-service','76.6%','↑ 9.9 điểm %','810K yêu cầu. Đỉnh T11 77.2% (Completion 59.0%). Cả năm 72.4%.'],
 ['AutoSR','20.0%','↑ 7.2 điểm %','212K. Kỹ thuật 12.25%, dịch vụ khách hàng 7.75%. Cả năm 16.9%.'],
@@ -150,12 +93,4 @@ $('topics').innerHTML=[
 ['Hỗ trợ kỹ thuật',692380,455708,41],['QnA khác',371066,371066,22],['QnA chính sách/thủ tục',247612,240494,15],['Thắc mắc cước',158526,69777,9],['Thanh lý/Tạm ngưng',125658,91782,7],['Đăng ký mới',66812,66812,4],['Khiếu nại',33921,15234,2]
 ].map(([t,a,d,p])=>`<div class="row"><span><b>${t}</b><br><small>${n(a)} (${p}%)</small></span><div class="bar"><i style="width:${a/6923.8}%"><i style="width:${d/a*100}%"></i></i></div><span><small>Daisy: ${n(d)} (${(d/a*100).toFixed(1)}%)</small></span></div>`).join('');
 
-const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function count(el){const t=el.textContent,m=t.match(/[\d.]+/);if(!m||still)return;
-const d=(m[0].split('.')[1]||'').length;let k=0;const id=setInterval(()=>{k++;el.textContent=t.replace(m[0],(m[0]*k/12).toFixed(d));if(k>=12){clearInterval(id);el.textContent=t}},55)}
-const io=new IntersectionObserver(es=>es.filter(e=>e.isIntersecting).forEach((e,i)=>{io.unobserve(e.target);setTimeout(()=>{e.target.classList.add('in');const b=e.target.querySelector(':scope>b');if(b)count(b)},i*90)}),{threshold:.1});
-document.querySelectorAll('.card').forEach(c=>io.observe(c));
-
-for(let i=0;i<7;i++){const e=document.createElement('i');e.className='petal';e.setAttribute('aria-hidden','true');
-e.style.cssText=`left:${Math.random()*95}%;animation-duration:${6+Math.random()*7}s;animation-delay:-${Math.random()*12}s`;document.body.append(e)}
 </script></body></html>
